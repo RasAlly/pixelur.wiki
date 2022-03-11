@@ -17,6 +17,8 @@
 * `has_many posts`
 * `has_many comments`
 
+<br/>
+
 ## `posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -29,6 +31,8 @@
 * index on `creator_id`
 * `creator_id` references `users`
 * `belongs_to creator` 
+
+<br/>
 
 ## `comments`
 | column name  | data type | details                        |
