@@ -27,10 +27,12 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and any image r
 * Users can attach tags to their post 
 * Each tag when clicked shows all post that have that tag
 
-**7. Search Bar (1 day)**
-* Users can search for posts by tags, users, or image titles
+**7. Production README (0.5 days)**
+<br/>
+<br/>
 
-**8. Production README (0.5 days)**
+**BONUS: Search Bar (1 day)**
+* Users can search for posts by tags, users, or image titles
 
 
 
