@@ -28,7 +28,7 @@
 
 * index on `creator_id`
 * `creator_id` references `users`
-* `belongs_to creator_id` 
+* `belongs_to creator` 
 
 ## comments
 | column name  | data type | details                        |
@@ -40,6 +40,7 @@
 | updated_at   | datetime  | not null                       |
 | created_at   | datetime  | not null                       |
 
-* index on `creator_id`
-* `creator_id` references `users`
-* `belongs_to creator_id
+* `commenter_id` references `users`
+* `post_id` references `post`
+* `belongs_to commenter`
+* `belongs_to post`
