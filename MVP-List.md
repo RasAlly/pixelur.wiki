@@ -18,9 +18,19 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and anything im
 * Logged in users can vote a post up or down
 * The vote count is displayed on each post
 
-**5. Comments (2 day)**
+**5. Comments (2 days)**
 * Logged in users can comment on a post 
 * Logged in users can delete comments they posted
 * All users can view comments on post
+
+**6. Tags (1 day)**
+* Users can attach tags to their post 
+* Each tag when clicked shows all post that have that tag
+
+**7. Search Bar (1 day)**
+* Users can search for posts by tags, users, or image titles
+
+**7. Production README (0.5 days)**
+
 
 
