@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users
+## users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -16,3 +16,17 @@
 * index on `session_token, unique: true` 
 * `has_many posts`
 * `has_many comments`
+
+## posts
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed, unique      |
+| creator_id  | integer   | not null, indexed, foreign_key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on `creator_id`
+* `creator_id` references `users`
+* `belongs_to creator_id` 
