@@ -10,11 +10,16 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and anything im
 * Users can't use certain features without logging in 
 
 **3. Posts (2 days)**
-* Logged in Users can create a new post
-* Logged in Users can delete their post
+* Logged in users can create a new post
+* Logged in users can delete their post
 * All Users can browse through content other users posted
 
 **4. Votes (1 day)**
-* Logged in Users can vote a post up or down
+* Logged in users can vote a post up or down
+
+**4. Votes (2 day)**
+* Logged in users can comment on a post 
+* Logged in users can delete a comment they posted
+
 * The vote count is displayed on each post
 
