@@ -18,7 +18,6 @@
 * `has_many comments`
 
 ## posts
-
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -30,3 +29,17 @@
 * index on `creator_id`
 * `creator_id` references `users`
 * `belongs_to creator_id` 
+
+## comments
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| body         | string    | not null                       |
+| commenter_id | integer   | not null, indexed, foreign_key |
+| post_id      | integer   | not null, indexed, foreign_key |
+| updated_at   | datetime  | not null                       |
+| created_at   | datetime  | not null                       |
+
+* index on `creator_id`
+* `creator_id` references `users`
+* `belongs_to creator_id
