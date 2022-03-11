@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -17,7 +17,7 @@
 * `has_many posts`
 * `has_many comments`
 
-## posts
+## `posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -30,7 +30,7 @@
 * `creator_id` references `users`
 * `belongs_to creator` 
 
-## comments
+## `comments`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
