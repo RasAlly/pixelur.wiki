@@ -30,7 +30,7 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and anything im
 **7. Search Bar (1 day)**
 * Users can search for posts by tags, users, or image titles
 
-**7. Production README (0.5 days)**
+**8. Production README (0.5 days)**
 
 
 
