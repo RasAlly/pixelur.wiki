@@ -15,6 +15,6 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and anything im
 * All Users can browse through content other users posted
 
 **4. Votes (1 day)**
-*Logged in Users can vote a post up or down
-*The vote count is displayed on each post
+* Logged in Users can vote a post up or down
+* The vote count is displayed on each post
 
