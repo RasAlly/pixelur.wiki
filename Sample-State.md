@@ -1,40 +1,43 @@
-# Sample State
+## Sample State
 ```js
 {
   entities: {
-    chirps: {
+    posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        title: "pixelur is the best",
+        creatorId: 9,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        title: "check out this funny meme",
+        creatorId: 17,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        title: "I love apples",
+        creatorId: 9,
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      9: {
+        id: 9,
+        username: "user162", 
+        email: "user162@gmail.com"
+
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      17: {
+        id: 17,
+        username: "user823",
+        email: "user823@gmail.com"
       }
     },
-    likes: {
+    comments: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           body: "I agree!!"
+           commenterId: 17,
+           postId: 1
         }
     }
   },
@@ -44,8 +47,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 17 }
 }
 ```
