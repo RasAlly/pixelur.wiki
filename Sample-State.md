@@ -6,17 +6,17 @@
       1: {
         id: 1,
         title: "pixelur is the best",
-        creatorId: 9,
+        creatorId: 9
       },
       2: {
         id: 2,
         title: "check out this funny meme",
-        creatorId: 17,
+        creatorId: 17
       },
       3: {
         id: 3,
         title: "I love apples",
-        creatorId: 9,
+        creatorId: 9
       }
     },
     users: {
@@ -46,7 +46,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 17 }
 }
