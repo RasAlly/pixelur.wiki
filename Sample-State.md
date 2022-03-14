@@ -35,7 +35,7 @@
     comments: {
         1: {
            id: 1, 
-           body: "I agree!!"
+           body: "I agree!!",
            commenterId: 17,
            postId: 1
         }
