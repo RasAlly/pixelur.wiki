@@ -25,6 +25,7 @@
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null     |
 | `creator_id`  | integer   | not null, indexed, foreign_key |
+| `tag_id`  | integer  | indexed, foreign_key                    |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
@@ -44,8 +45,10 @@
 | `updated_at`   | datetime  | not null                       |
 | `created_at`   | datetime  | not null                       |
 
+* index on `commenter_id`
+* index on `post_id`
 * `commenter_id` references `users`
-* `post_id` references `post`
+* `post_id` references `posts`
 * `belongs_to commenter`
 * `belongs_to post`
 
@@ -58,5 +61,16 @@
 | `updated_at`   | datetime  | not null                       |
 | `created_at`   | datetime  | not null                       |
 
+* index on `post_id`
 * `post_id` references `posts`
 * `belongs_to post`
+
+## `tags`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `title`         | body   | not null, unique                      |
+| `updated_at`   | datetime  | not null                       |
+| `created_at`   | datetime  | not null                       |
+
+* `has many posts`
