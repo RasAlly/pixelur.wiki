@@ -17,5 +17,11 @@
   * `PostForm`
 * `/posts/:postId`
   * `PostShow`
+  * `CommentForm`
+  * `CommentIndex`
+    * `CommentIndexItem` 
+  * `TagIndex`
+    * `TagIndexItem` 
+  * `VoteComponent`
 * `/posts/:postId/edit`
   * `PostForm`
