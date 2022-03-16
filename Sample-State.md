@@ -6,17 +6,20 @@
       1: {
         id: 1,
         title: "pixelur is the best",
-        creatorId: 9
+        creatorId: 9,
+        imageUrl: sample.png
       },
       2: {
         id: 2,
         title: "check out this funny meme",
-        creatorId: 17
+        creatorId: 17,
+        imageUrl: sample.png
       },
       3: {
         id: 3,
         title: "I love apples",
-        creatorId: 9
+        creatorId: 9,
+        imageUrl: sample.png
       }
     },
     users: {
