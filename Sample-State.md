@@ -23,14 +23,14 @@
       9: {
         id: 9,
         username: "user162", 
-        email: "user162@gmail.com"
+        email: "user162@gmail.com",
         postIds: [1, 3]
 
       },
       17: {
         id: 17,
         username: "user823",
-        email: "user823@gmail.com"
+        email: "user823@gmail.com",
         postIds: [2]
       }
     },
