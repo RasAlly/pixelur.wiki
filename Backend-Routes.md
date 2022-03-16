@@ -19,3 +19,7 @@
 * `POST /api/posts` - creates a post
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
+
+### `votes`
+* `POST /api/votes` - upvotes a post
+* `DELETE /api/votes/:id`- downvotes a post
