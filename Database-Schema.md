@@ -48,3 +48,15 @@
 * `post_id` references `post`
 * `belongs_to commenter`
 * `belongs_to post`
+
+## `votes`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `amount`         | integer    | not null                       |
+| `post_id`      | integer   | not null, indexed, foreign_key |
+| `updated_at`   | datetime  | not null                       |
+| `created_at`   | datetime  | not null                       |
+
+* `post_id` references `posts`
+* `belongs_to post`
