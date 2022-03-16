@@ -8,6 +8,7 @@
         title: "pixelur is the best",
         creatorId: 9,
         imageUrl: sample.png,
+        tagIds: [1, 2],
         numVotes: [23, 5] //first num == upvotes : second num == downvotes
       },
       2: {
@@ -22,6 +23,7 @@
         title: "I love apples",
         creatorId: 9,
         imageUrl: sample.png,
+        tagIds: [1],
         numVotes: [79, 7]
       }
     },
@@ -46,6 +48,18 @@
            body: "I agree!!",
            commenterId: 17,
            postId: 1
+        }
+    },
+    tags: {
+        1: {
+           id: 1, 
+           title: "funny",
+           postIds: [1, 3]
+        }
+        2: {
+           id: 1, 
+           title: "news",
+           postIds: [1]
         }
     }
   },
