@@ -7,19 +7,22 @@
         id: 1,
         title: "pixelur is the best",
         creatorId: 9,
-        imageUrl: sample.png
+        imageUrl: sample.png,
+        numVotes: [23, 5] //first num == upvotes : second num == downvotes
       },
       2: {
         id: 2,
         title: "check out this funny meme",
         creatorId: 17,
-        imageUrl: sample.png
+        imageUrl: sample.png,
+        numVotes: [235, 43]
       },
       3: {
         id: 3,
         title: "I love apples",
         creatorId: 9,
-        imageUrl: sample.png
+        imageUrl: sample.png,
+        numVotes: [79, 7]
       }
     },
     users: {
