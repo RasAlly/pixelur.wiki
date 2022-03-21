@@ -9,14 +9,16 @@
         creatorId: 9,
         imageUrl: sample.png,
         tagIds: [1, 2],
-        numVotes: [23, 5] //first num == upvotes : second num == downvotes
+        upVotes: 23,
+        downVotes: 5
       },
       2: {
         id: 2,
         title: "check out this funny meme",
         creatorId: 17,
         imageUrl: sample.png,
-        numVotes: [235, 43]
+        upVotes: 235,
+        downVotes: 43
       },
       3: {
         id: 3,
@@ -24,7 +26,8 @@
         creatorId: 9,
         imageUrl: sample.png,
         tagIds: [1],
-        numVotes: [79, 7]
+        upVotes: 79,
+        downVotes: 7
       }
     },
     users: {
