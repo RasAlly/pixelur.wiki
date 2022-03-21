@@ -20,6 +20,9 @@
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
 
+### `comments`
+* `POST /api/comments` - creates a comment
+* `DELETE /api/comments/:id`- deletes a comment
+
 ### `votes`
-* `POST /api/votes` - upvotes a post
-* `DELETE /api/votes/:id`- downvotes a post
+* `POST /api/votes` - upvotes or downvotes a vote
