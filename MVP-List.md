@@ -11,6 +11,7 @@ Pixelur, a Imgur clone, is a place to find or share memes, gifs, and any image r
 
 **3. Posts (2 days)**
 * Logged in users can create a new post
+* Logged in users can update an existing post
 * Logged in users can delete their post
 * All Users can browse through content other users posted
 
