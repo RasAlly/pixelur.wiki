@@ -1,7 +1,7 @@
 Welcome to the pixelur wiki!
 # Pixelur Design Docs
 
-[Pixelur Live]()
+[Pixelur Live](https://pixelur.herokuapp.com/#/)
 
 * [MVP List](https://github.com/RasAlly/pixelur/wiki/MVP-List)
 * [Database Schema](https://github.com/RasAlly/pixelur/wiki/Database-Schema)
